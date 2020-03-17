@@ -16,5 +16,7 @@
 
    Start Pycharm
 
+- Install SQLLite
+
 
 
